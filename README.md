@@ -39,3 +39,9 @@ uv run python -m http.server 8000 --directory docs/build/html
 ![Envelope e Trajetória 3D](figures/fig1_workspace_trajectory_3d.png)
 ![Cinemática e Rastreamento](figures/fig2_kinematics_tracking.png)
 ![Dinâmica de Euler-Lagrange](figures/fig3_dynamics_torques.png)
+
+## Demonstração em Vídeo (Animação 3D)
+
+[![Assistir Demonstração 3D do SCARA](media/scara_preview.png)](https://jvfg92.github.io/scara-sim/validation.html)
+
+> **[Assistir ao vídeo embarcado na página de Validação do Sphinx](https://jvfg92.github.io/scara-sim/validation.html)**
