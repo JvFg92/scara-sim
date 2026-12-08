@@ -2,10 +2,9 @@
 
 Aplicação dedicada em Python (gerenciada com **`uv`**) para modelagem, simulação 3D interativa em **Dear PyGui**, validação de segurança e comunicação serial binária (v2, `921600` baud) com o firmware **ESP32** do robô **SCARA RRP** ($L_1 = 228.0\text{ mm}$, $L_2 = 136.5\text{ mm}$).
 
-- **Documentação Técnica (Sphinx / GitHub Pages):** `https://jvfg92.github.io/scara-sim/`
+- **Documentação Técnica (Sphinx):** [https://jvfg92.github.io/scara-sim/](https://jvfg92.github.io/scara-sim/)
 - **Relatório Técnico Completo:** [`REPORT.md`](REPORT.md)
-- - **Documentação Técnica (Sphinx):** [https://jvfg92.github.io/scara-sim/](https://jvfg92.github.io/scara-sim/)
-
+- 
 ## Recursos Implementados
 
 - **Cinemática Direta, Inversa e Jacobiano (`kinematics.py`):** FK exata, IK analítica (*Elbow-Down* e *Elbow-Up*), Jacobiano geométrico $J(q)$ e manipulabilidade $|\det J| = L_1 L_2 |\sin q_2|$.
