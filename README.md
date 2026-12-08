@@ -4,6 +4,7 @@ Aplicação dedicada em Python (gerenciada com **`uv`**) para modelagem, simula�
 
 - **Documentação Técnica (Sphinx / GitHub Pages):** `https://jvfg92.github.io/scara-sim/`
 - **Relatório Técnico Completo:** [`REPORT.md`](REPORT.md)
+- - **Documentação Técnica (Sphinx):** [https://jvfg92.github.io/scara-sim/](https://jvfg92.github.io/scara-sim/)
 
 ## Recursos Implementados
 
