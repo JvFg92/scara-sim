@@ -1,0 +1,29 @@
+[project]
+name = "scara-sim"
+version = "0.1.0"
+description = "Simulação cinemática, dinâmica, planejamento de trajetória, segurança e controle 3D (Dear PyGui) para robô SCARA com comunicação serial ESP32."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dearpygui>=2.0.0",
+    "matplotlib>=3.9.0",
+    "numpy>=2.0.0",
+    "pyserial>=3.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "sphinx>=8.0.0",
+    "sphinx-rtd-theme>=3.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scara_sim"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
