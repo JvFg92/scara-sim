@@ -1,6 +1,6 @@
 # Relatório Técnico — Simulação, Dinâmica e Controle 3D do Robô SCARA (ESP32)
 
-> **Documentação da API (Sphinx):** `https://<SEU-USUARIO>.github.io/<SEU-REPOSITORIO>/`
+> **Documentação da API (Sphinx):** `https://jvfg92.github.io/scara-sim/`
 
 ## 1. Especificidades do Manipulador SCARA
 

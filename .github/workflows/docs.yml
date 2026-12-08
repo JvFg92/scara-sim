@@ -35,13 +35,13 @@ jobs:
       - name: Sync dependencies (dev group with Sphinx)
         run: uv sync --group dev
 
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
       - name: Build Sphinx HTML
         run: |
           uv run sphinx-build -b html docs/source docs/build/html
           touch docs/build/html/.nojekyll
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
